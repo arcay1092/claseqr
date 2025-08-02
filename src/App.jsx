@@ -1,12 +1,23 @@
-import React from 'react';
-import './App.css';
-import qrCodeImage from './assets/qr-code.png'; 
+import { QRCode } from "react-qrcode-logo";
+import "./App.css";
+
 function App() {
   return (
-    <div className="card">
-      <img src={qrCodeImage} alt="Código QR" className="qr-image" />
-      <h3>MI QR</h3>
-      <p>Escanea el código para visitar el sitio.</p>
+    <div className="container">
+      <section className="card">
+        <QRCode
+          value="https://wa.me/573214329880"
+          size={250}
+          bgColor="#ffffff"
+          fgColor="#005eff"
+          logoText="Genaro"
+          quietZone={10}
+          ecLevel="H"
+          logoWidth={80}
+        />
+      </section>
+      <h3>QR REAL</h3>
+      <p>Este QR es de Genaro Garcia.</p>
     </div>
   );
 }
