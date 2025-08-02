@@ -1,0 +1,52 @@
+/* Asegura que el contenedor ocupe toda la pantalla */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #09392c;
+}
+
+/* Solo centrado horizontal y separación vertical */
+body {
+  display: flex;
+  justify-content: center;   /* Centrado horizontal */
+  padding: 40px 0;           /* Espacio arriba y abajo */
+}
+
+/* Tarjeta vertical */
+.card {
+  width: 300px;
+  height: 480px;
+  background-color: #838e8c;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+  
+}
+
+/* Imagen QR */
+.qr-image {
+  width: 300px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+/* Texto */
+.card h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: black;
+}
